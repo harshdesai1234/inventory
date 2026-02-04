@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Steel Sheet 5mm",
+    "category": "Raw Material",
+    "unit": "Sheet",
+    "min": 20,
+    "quantity": 147,
+    "price": "97.91"
+  },
+  {
+    "id": 2,
+    "name": "Aluminum Ingot",
+    "category": "Raw Material",
+    "unit": "kg",
+    "min": 100,
+    "quantity": 224,
+    "price": "23.44"
+  },
+  {
+    "id": 3,
+    "name": "Copper Wire 2mm",
+    "category": "Raw Material",
+    "unit": "m",
+    "min": 500,
+    "quantity": 495,
+    "price": "93.10"
+  },
+  {
+    "id": 4,
+    "name": "Plastic Pellets (Red)",
+    "category": "Raw Material",
+    "unit": "kg",
+    "min": 200,
+    "quantity": 110,
+    "price": "32.85"
+  },
+  {
+    "id": 5,
+    "name": "Bolts M6",
+    "category": "Component",
+    "unit": "pcs",
+    "min": 1000,
+    "quantity": 468,
+    "price": "51.16"
+  },
+  {
+    "id": 6,
+    "name": "Nuts M6",
+    "category": "Component",
+    "unit": "pcs",
+    "min": 1000,
+    "quantity": 377,
+    "price": "88.24"
+  },
+  {
+    "id": 7,
+    "name": "Widget A Casing",
+    "category": "Component",
+    "unit": "pcs",
+    "min": 50,
+    "quantity": 416,
+    "price": "18.25"
+  },
+  {
+    "id": 8,
+    "name": "Widget B Base",
+    "category": "Component",
+    "unit": "pcs",
+    "min": 50,
+    "quantity": 31,
+    "price": "80.15"
+  },
+  {
+    "id": 9,
+    "name": "Finished Widget A",
+    "category": "Finished Goods",
+    "unit": "unit",
+    "min": 10,
+    "quantity": 239,
+    "price": "47.31"
+  },
+  {
+    "id": 10,
+    "name": "Finished Widget B",
+    "category": "Finished Goods",
+    "unit": "unit",
+    "min": 10,
+    "quantity": 441,
+    "price": "40.10"
+  }
+]
